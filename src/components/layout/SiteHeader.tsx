@@ -120,13 +120,8 @@ export function SiteHeader({
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[var(--accent-primary)] font-display text-sm font-semibold text-[var(--accent-on-primary)]">
             AV
           </span>
-          <span className="flex flex-col leading-none">
-            <span className="font-display text-[17px] font-semibold tracking-[-0.02em] text-[var(--text-primary)]">
-              Alpha Vale
-            </span>
-            <span className="text-[10px] font-medium tracking-[0.06em] text-[var(--text-muted)] uppercase">
-              Taubaté · SP
-            </span>
+          <span className="font-display text-[17px] font-semibold tracking-[-0.02em] text-[var(--text-primary)]">
+            Alpha Vale
           </span>
         </a>
 
