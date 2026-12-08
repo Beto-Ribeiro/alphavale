@@ -57,7 +57,7 @@ export function ContactCTA({ selectedSubject }: ContactCTAProps) {
 
             <div className="mt-5 space-y-2.5">
               <div className="flex items-center gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-3">
-                <MessageCircle className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" aria-hidden="true" />
+                <MessageCircle className="h-4 w-4 shrink-0 text-[var(--accent-botanical)]" aria-hidden="true" />
                 <div className="min-w-0">
                   <p className="text-xs font-semibold text-[var(--text-primary)]">WhatsApp</p>
                   <p className="truncate text-xs text-[var(--text-muted)]">
@@ -67,7 +67,7 @@ export function ContactCTA({ selectedSubject }: ContactCTAProps) {
               </div>
 
               <div className="flex items-center gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-3">
-                <Phone className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" aria-hidden="true" />
+                <Phone className="h-4 w-4 shrink-0 text-[var(--accent-warm)]" aria-hidden="true" />
                 <div className="min-w-0">
                   <p className="text-xs font-semibold text-[var(--text-primary)]">Telefone</p>
                   <p className="truncate text-xs text-[var(--text-muted)]">
@@ -77,7 +77,7 @@ export function ContactCTA({ selectedSubject }: ContactCTAProps) {
               </div>
 
               <div className="flex items-center gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-3">
-                <Mail className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" aria-hidden="true" />
+                <Mail className="h-4 w-4 shrink-0 text-[var(--accent-warm)]" aria-hidden="true" />
                 <div className="min-w-0">
                   <p className="text-xs font-semibold text-[var(--text-primary)]">E-mail</p>
                   <p className="truncate text-xs text-[var(--text-muted)]">
@@ -87,7 +87,7 @@ export function ContactCTA({ selectedSubject }: ContactCTAProps) {
               </div>
 
               <div className="flex items-center gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-3">
-                <Instagram className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" aria-hidden="true" />
+                <Instagram className="h-4 w-4 shrink-0 text-[var(--accent-warm)]" aria-hidden="true" />
                 <div className="min-w-0">
                   <p className="text-xs font-semibold text-[var(--text-primary)]">Instagram</p>
                   <p className="truncate text-xs text-[var(--text-muted)]">
@@ -97,7 +97,7 @@ export function ContactCTA({ selectedSubject }: ContactCTAProps) {
               </div>
 
               <div className="flex items-center gap-3 rounded-2xl border border-[var(--border-subtle)] bg-[var(--bg-canvas)] px-4 py-3">
-                <MapPin className="h-4 w-4 shrink-0 text-[var(--accent-primary)]" aria-hidden="true" />
+                <MapPin className="h-4 w-4 shrink-0 text-[var(--accent-botanical)]" aria-hidden="true" />
                 <div className="min-w-0">
                   <p className="text-xs font-semibold text-[var(--text-primary)]">Atuação</p>
                   <p className="truncate text-xs text-[var(--text-muted)]">

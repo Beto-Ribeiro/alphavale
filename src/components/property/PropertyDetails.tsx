@@ -107,7 +107,7 @@ export function PropertyDetails({
                 aria-pressed={isFavorite}
                 className={`inline-flex h-11 items-center gap-1.5 rounded-full border px-3.5 text-xs font-semibold transition-colors ${
                   isFavorite
-                    ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-[var(--accent-on-primary)]'
+                    ? 'border-[var(--accent-botanical)] bg-[var(--accent-botanical)] text-[#f7f5f0]'
                     : 'border-[var(--border-subtle)] bg-[var(--bg-canvas)] text-[var(--text-primary)] hover:bg-[var(--bg-surface-subtle)]'
                 }`}
               >
@@ -236,7 +236,7 @@ export function PropertyDetails({
               </h1>
 
               <p className="mt-2 inline-flex items-center gap-1.5 text-sm text-[var(--text-secondary)]">
-                <MapPin className="h-4 w-4 text-[var(--accent-primary)]" aria-hidden="true" />
+                <MapPin className="h-4 w-4 text-[var(--accent-botanical)]" aria-hidden="true" />
                 <span>
                   {property.neighborhood}, {property.city} - SP
                   {property.developmentName ? ` · ${property.developmentName}` : ''}
@@ -249,7 +249,7 @@ export function PropertyDetails({
                   <p className="text-xs font-medium text-[var(--text-muted)]">
                     Valor ilustrativo de apresentação
                   </p>
-                  <p className="mt-0.5 text-2xl font-bold text-[var(--accent-primary)] tabular-nums sm:text-3xl">
+                  <p className="mt-0.5 text-2xl font-bold text-[var(--accent-warm)] tabular-nums sm:text-3xl">
                     {formatCurrencyBRL(property.price, property.purpose)}
                   </p>
                   {property.priceNote && (
@@ -349,7 +349,7 @@ export function PropertyDetails({
               <span className="block text-[11px] font-medium text-[var(--text-muted)]">
                 Valor demonstrativo
               </span>
-              <span className="text-base font-bold text-[var(--accent-primary)] tabular-nums">
+              <span className="text-base font-bold text-[var(--accent-warm)] tabular-nums">
                 {formatCurrencyBRL(property.price, property.purpose)}
               </span>
             </div>

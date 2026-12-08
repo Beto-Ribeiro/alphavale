@@ -45,7 +45,7 @@ export function PropertyCard({
         <span
           className={`flex h-8 w-8 items-center justify-center rounded-full border transition-colors ${
             isFavorite
-              ? 'border-[var(--accent-primary)] bg-[var(--accent-primary)] text-[var(--accent-on-primary)]'
+              ? 'border-[var(--accent-botanical)] bg-[var(--accent-botanical)] text-[#f7f5f0]'
               : 'border-white/30 bg-black/40 text-white backdrop-blur-xs hover:bg-black/60'
           }`}
         >
@@ -89,7 +89,7 @@ export function PropertyCard({
           </p>
 
           <div className="mt-auto pt-2.5">
-            <p className="text-[14px] font-bold leading-tight text-[var(--accent-primary)] tabular-nums sm:text-[16px]">
+            <p className="text-[14px] font-bold leading-tight text-[var(--accent-warm)] tabular-nums sm:text-[16px]">
               {formatCurrencyBRL(property.price, property.purpose)}
             </p>
             <p className="mt-1 text-[10.5px] leading-tight text-[var(--text-muted)] tabular-nums sm:text-xs">

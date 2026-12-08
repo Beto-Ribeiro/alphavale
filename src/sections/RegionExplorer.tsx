@@ -63,7 +63,7 @@ function FlyingRegionCard({
           <h3 className="font-display text-sm xl:text-[15px] font-medium text-[var(--text-primary)] truncate">
             {region.name}
           </h3>
-          <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-[var(--accent-primary)]" aria-hidden="true" />
+          <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-[var(--accent-warm)]" aria-hidden="true" />
         </div>
         <p className="mt-0.5 text-[11px] text-[var(--text-secondary)] line-clamp-1">
           {region.subtitle}
@@ -136,7 +136,7 @@ export function RegionExplorer({ regions, onSelectRegion }: RegionExplorerProps)
                     {region.name}
                   </h3>
                   <ArrowUpRight
-                    className="h-3.5 w-3.5 shrink-0 text-[var(--accent-primary)]"
+                    className="h-3.5 w-3.5 shrink-0 text-[var(--accent-warm)]"
                     aria-hidden="true"
                   />
                 </div>

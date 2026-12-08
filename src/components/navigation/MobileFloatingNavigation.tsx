@@ -68,7 +68,7 @@ export function MobileFloatingNavigation({
                   layoutId={prefersReduced ? undefined : 'mobile-nav-active-pill'}
                   transition={{ type: 'spring', stiffness: 420, damping: 34 }}
                   aria-hidden="true"
-                  className="absolute inset-x-1 inset-y-1 rounded-[24px] border border-[var(--border-subtle)] bg-[var(--accent-primary-soft)]"
+                  className="absolute inset-x-1 inset-y-1 rounded-[24px] border border-[var(--border-subtle)] bg-[var(--accent-warm-soft)]"
                 />
               )}
 
@@ -76,9 +76,9 @@ export function MobileFloatingNavigation({
                 <Icon
                   className={`h-[19px] w-[19px] transition-all duration-200 ${
                     isActive
-                      ? 'text-[var(--accent-primary)] stroke-[2.25]'
+                      ? 'text-[var(--accent-warm)] stroke-[2.25]'
                       : 'text-[var(--text-secondary)] stroke-[1.75]'
-                  } ${id === 'favoritos' && isActive ? 'fill-[var(--accent-primary)]/20' : ''}`}
+                  } ${id === 'favoritos' && isActive ? 'fill-[var(--accent-warm)]/20' : ''}`}
                   aria-hidden="true"
                 />
                 {showFavCount && (
@@ -96,7 +96,7 @@ export function MobileFloatingNavigation({
                   isCompact ? 'sr-only' : ''
                 } ${
                   isActive
-                    ? 'font-semibold text-[var(--accent-primary)]'
+                    ? 'font-semibold text-[var(--accent-warm)]'
                     : 'font-medium text-[var(--text-secondary)]'
                 }`}
               >

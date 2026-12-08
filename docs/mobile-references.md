@@ -16,9 +16,13 @@
   - 5 itens equilibrados: `Início`, `Buscar`, `Imóveis`, `Salvos` (favoritos locais) e `Contato`.
   - Alvos mínimos de toque `>= 46 × 46 px` e espaçamento inferior calculado com `env(safe-area-inset-bottom)`.
   - Indicador ativo multi-sinal: pílula de fundo deslizante (`layoutId`), mudança de peso/preenchimento do ícone, texto destacado e `aria-current="page"`.
-  - Contador discreto de favoritos usando tokens da marca (`--accent-primary`), sem badges vermelhos de redes sociais.
+  - Notificações vermelhas de redes sociais foram substituídas por indicador discreto em grafite e bronze terracota.
   - Compactação sutil ao rolar rapidamente para baixo (oculta apenas o texto visual mantendo o rótulo acessível em `sr-only`), retornando ao rolar para cima.
   - Desaparece no modo detalhe do imóvel (`PropertyDetails`), cedendo lugar à barra contextual fixa de conversão ("Valor + Solicitar visita").
+
+### Hero Mobile Editorial com Busca Sobreposta (Airbnb / Compass / Zillow)
+- **Motivo da revisão:** a interação de planta-para-foto por cursor (`HeroReveal`) gerava peso visual e empurrava a fotografia para baixo na dobra inicial de smartphones.
+- **Solução adotada:** no mobile (`< 840px`), o hero exibe fotografia arquitetônica imediata acima da dobra com vinheta para legibilidade do título em `Vollkorn`, e a caixa de busca (`PropertySearch`) sobrepõe suavemente a borda inferior da imagem dentro da zona confortável do polegar. O `HeroReveal` foi mantido exclusivamente no desktop (`>= 840px`).
 
 ### Busca progressiva e filtros em Bottom Sheet (`PropertySearch` + `FilterSheet`)
 - **Referências:** padrão de entrada limpa com filtro rápido (Airbnb / QuintoAndar).
@@ -48,6 +52,7 @@
 | --- | --- | --- | --- |
 | Navegação principal | Barra inferior flutuante em cápsula (5 itens) | Barra inferior flutuante centrada (`max-w-[430px]`) | Cabeçalho superior que condensa em cápsula ao rolar + dropdowns com prévia |
 | Catálogo | 2 colunas obrigatórias | 2 a 3 colunas (`md:grid-cols-3`) | 3 a 4 colunas (`xl:grid-cols-4`) |
-| Carrossel em destaque | Faixa horizontal com snap + swipe + botões | Faixa horizontal com snap | Palco cilíndrico côncavo em perspectiva |
+| Carrossel em destaque | Anel giratório Bencho com escala responsiva + ficha do imóvel abaixo | Anel giratório Bencho + ficha abaixo | Anel giratório Bencho em escala ampliada + arraste/teclado |
+| Galeria de casas | Acordeão vertical por toque (`ImageAccordion`) | Faixa horizontal expansível | Faixa horizontal expansível no hover/foco/clique |
 | Seção de regiões | Grade tátil de 2 colunas | Grade de 3 colunas | Flying Media Scroll curto (`150vh`) |
 | Detalhes do imóvel | Tela cheia com barra fixa inferior de visita | Tela cheia / modal amplo | Modal centralizado com botão direto |

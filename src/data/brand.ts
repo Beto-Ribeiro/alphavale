@@ -43,7 +43,6 @@ export const BRAND_INFO: BrandInfo = {
 };
 
 export const HERO_COPY = {
-  eyebrow: 'Taubaté e Vale do Paraíba · Demonstração comercial',
   headline: 'Seu próximo endereço em Taubaté.',
   subtitle: 'Casas, apartamentos e terrenos reunidos em uma busca direta no celular.',
   primaryCta: 'Ver imóveis',

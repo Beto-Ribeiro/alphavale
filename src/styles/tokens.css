@@ -3,7 +3,7 @@
   --font-display: 'Vollkorn', Georgia, 'Times New Roman', serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
-  /* Cores — Tema Claro (Padrão) */
+  /* Cores — Tema Claro (Calcário quente, grafite arquitetônico, bronze terracota e verde botânico pontual) */
   --bg-canvas: #f7f5f0;
   --bg-surface: #ffffff;
   --bg-surface-subtle: #efece4;
@@ -15,13 +15,20 @@
   --text-secondary: #525752;
   --text-muted: #626761;
 
-  --accent-primary: #204234;
-  --accent-primary-hover: #173126;
-  --accent-primary-soft: rgba(32, 66, 52, 0.1);
+  --accent-primary: #1c1e1c;
+  --accent-primary-hover: #2f332f;
+  --accent-primary-soft: rgba(28, 30, 28, 0.08);
   --accent-on-primary: #f7f5f0;
 
-  --accent-warm: #854d2b;
-  --accent-warm-soft: rgba(133, 77, 43, 0.11);
+  --accent-warm: #8e4f2c;
+  --accent-warm-soft: rgba(142, 79, 44, 0.11);
+  --accent-warm-on: #fdfbf8;
+
+  --accent-botanical: #2b5241;
+  --accent-botanical-soft: rgba(43, 82, 65, 0.11);
+
+  --ink-rgb: 24, 26, 24;
+  --shadow-rgb: 24, 26, 24;
 
   --border-subtle: rgba(24, 26, 24, 0.1);
   --border-strong: rgba(24, 26, 24, 0.22);
@@ -81,13 +88,20 @@
   --text-secondary: #b6bcb5;
   --text-muted: #989f97;
 
-  --accent-primary: #8fb8a2;
-  --accent-primary-hover: #a4c9b5;
-  --accent-primary-soft: rgba(143, 184, 162, 0.14);
-  --accent-on-primary: #111312;
+  --accent-primary: #f0ece3;
+  --accent-primary-hover: #ffffff;
+  --accent-primary-soft: rgba(240, 236, 227, 0.12);
+  --accent-on-primary: #141614;
 
-  --accent-warm: #d4a373;
-  --accent-warm-soft: rgba(212, 163, 115, 0.14);
+  --accent-warm: #d9a06c;
+  --accent-warm-soft: rgba(217, 160, 108, 0.15);
+  --accent-warm-on: #141614;
+
+  --accent-botanical: #8bb8a2;
+  --accent-botanical-soft: rgba(139, 184, 162, 0.14);
+
+  --ink-rgb: 243, 241, 235;
+  --shadow-rgb: 0, 0, 0;
 
   --border-subtle: rgba(243, 241, 235, 0.11);
   --border-strong: rgba(243, 241, 235, 0.24);

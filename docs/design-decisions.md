@@ -42,15 +42,17 @@ Durante a pesquisa, foram descartadas referências que não pertencem à empresa
   - Superfície de cards: `#FFFFFF` e `#EFECE4`
   - Texto principal: `#181A18` (~16,2:1 sobre `#F7F5F0`)
   - Texto secundário: `#525752` (~6,8:1 sobre `#F7F5F0`)
-  - Acento principal: `#204234` (Verde Mantiqueira profundo, ~10,8:1 com texto `#F7F5F0`)
-  - Acento secundário: `#854D2B` (terracota fosca, >5,8:1)
+  - Acento principal (CTAs e estrutura): `#1C1E1C` (grafite arquitetônico / ônix, >15:1 com `#F7F5F0`)
+  - Acento quente (valores e destaques): `#8E4F2C` (bronze terracota, >5,5:1)
+  - Acento botânico pontual (salvos e localização): `#2B5241` (Verde Mantiqueira usado com parcimônia)
 - **Tema escuro (grafite mineral, sem neon):**
   - Fundo principal: `#111312`
   - Superfície de cards: `#191C1A` e `#222623`
   - Texto principal: `#F3F1EB` (~16,5:1)
   - Texto secundário: `#B6BCB5` (~9,6:1)
-  - Acento principal: `#8FB8A2` (~8,8:1 com texto `#111312`)
-  - Acento secundário: `#D4A373` (~8,0:1)
+  - Acento principal: `#F0ECE3` (~14:1 com `#141614`)
+  - Acento quente: `#D9A06C` (~7,8:1)
+  - Acento botânico pontual: `#8BB8A2`
 
 ### Tipografia (Google Fonts, licença OFL)
 - **Títulos editoriais:** `Vollkorn` (400, 500, 600).
@@ -68,20 +70,23 @@ Durante a pesquisa, foram descartadas referências que não pertencem à empresa
    - Comportamento observado: barra superior desktop que condensa em cápsula flutuante ao rolar, com dropdown fluido e prévia fotográfica dinâmica.
    - Adaptação: aplicada apenas no desktop (`>= 840px`) em `SiteHeader.tsx`. No mobile (`< 840px`), o topo permanece mínimo e a navegação principal vai para a barra inferior flutuante.
 
-3. **Cylindrical Carousel (`Gravando_2026-12-08_143654.mp4`):**
-   - Comportamento observado: cartões verticais em curva côncava suave com controles anterior/próximo.
-   - Adaptação: em `FeaturedCarousel.tsx`, o desktop usa perspectiva côncava contida (`rotateY` proporcional à distância do centro) sem prejudicar leitura; o mobile usa faixa horizontal com swipe e snap nativos.
+3. **Carrossel giratório em destaque (`src/components/motion/Carousel.tsx`, Bencho MIT):**
+   - Substituiu a implementação anterior de carrossel em `FeaturedCarousel.tsx`.
+   - Utiliza o componente `Carousel` licenciado sob MIT (`bencho.dev/licence`), preservando os comentários originais, física de mola (`useSpring`) e movimento em anel contínuo com arraste, arremesso e inclinação tátil sob o ponteiro, mapeando os tokens do Bencho (`--bg`, `--font-ui`, `--ink-rgb`, `--shadow-rgb`, `--lift`, `--sway`) diretamente para os tokens da Alpha Vale em `src/styles/bencho.css`.
 
-4. **Liquid Arrow Button (`Gravando_2026-12-08_143940.mp4`):**
-   - Comportamento observado: pílula textual + círculo com seta `→` que se fundem de forma orgânica enquanto a seta rotaciona para `↗`.
-   - Adaptação: `LiquidArrowButton.tsx` aplica filtro SVG gooey escopado por `useId()` somente na camada de fundo, mantendo texto e seta vetorial nítidos, alvo mínimo de 48×48 px e desativação da deformação em `prefers-reduced-motion`.
+4. **Acordeão de imagens de casas (`src/components/motion/ImageAccordion.tsx`, inspirado no Bencho):**
+   - Posicionado imediatamente após `"Bairros e jeitos de morar"` em `HouseGalleryAccordion.tsx`.
+   - Exibe 6 residências clicáveis que expandem suavemente no hover/foco (desktop) ou toque (acordeão vertical no mobile).
 
-5. **Flying Media Scroll (`Gravando_2026-12-08_144044.mp4`):**
-   - Comportamento observado: título central fixo brevemente enquanto cartões fotográficos avançam em profundidade durante o scroll.
-   - Adaptação: `RegionExplorer.tsx` limita a altura sticky no desktop (`150vh`) para evitar bloqueio de rolagem e entrega grade direta de 2 colunas no mobile e em `prefers-reduced-motion`.
+5. **Liquid Arrow Button (`Gravando_2026-12-08_143940.mp4`):**
+   - `LiquidArrowButton.tsx` aplica filtro SVG gooey escopado por `useId()` somente na camada de fundo, mantendo texto e seta vetorial nítidos, alvo mínimo de 48×48 px e desativação da deformação em `prefers-reduced-motion`.
 
-6. **Liquid Cursor Reveal:**
-   - Implementado em `HeroReveal.tsx`: planta baixa vetorial sobreposta por fotografia real com máscara radial orgânica parcialmente aberta por padrão. Responde ao cursor no desktop, ao arraste por toque no mobile e possui botão visível ("Abrir foto" / "Ver planta") para acessibilidade.
+6. **Flying Media Scroll (`Gravando_2026-12-08_144044.mp4`):**
+   - `RegionExplorer.tsx` limita a altura sticky no desktop (`150vh`) para evitar bloqueio de rolagem e entrega grade direta de 2 colunas no mobile e em `prefers-reduced-motion`.
+
+7. **Hero Mobile Editorial vs. Liquid Cursor Reveal Desktop:**
+   - No desktop (`>= 840px`), `HeroReveal.tsx` mantém a revelação planta-para-foto por cursor/botão.
+   - No mobile (`< 840px`), `HeroReveal` foi removido para evitar travamento e excesso de altura; foi substituído por um banner fotográfico imediato com título sobreposto e barra de pesquisa elevada na borda inferior (padrão Airbnb/Compass/Zillow).
 
 ---
 

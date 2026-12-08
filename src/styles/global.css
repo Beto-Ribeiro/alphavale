@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import './bencho.css';
 
 @layer base {
   html {

@@ -25,8 +25,9 @@ import { FavoritesSheet } from './components/property/FavoritesSheet';
 
 import { HeroSection } from './sections/HeroSection';
 import { FeaturedCarousel } from './sections/FeaturedCarousel';
-import { RegionExplorer } from './sections/RegionExplorer';
 import { InstitutionalSection } from './sections/InstitutionalSection';
+import { RegionExplorer } from './sections/RegionExplorer';
+import { HouseGalleryAccordion } from './sections/HouseGalleryAccordion';
 import { ContactCTA } from './sections/ContactCTA';
 
 function findPropertyByHash(): Property | null {
@@ -202,6 +203,15 @@ export function App() {
           regions={DEMO_REGIONS}
           onSelectRegion={(patch) => {
             setFilters({ ...DEFAULT_FILTERS, ...patch });
+            scrollToSection('catalogo');
+          }}
+        />
+
+        <HouseGalleryAccordion
+          properties={DEMO_PROPERTIES}
+          onSelectProperty={openPropertyDetails}
+          onExploreHouses={() => {
+            setFilters({ ...DEFAULT_FILTERS, type: 'casa' });
             scrollToSection('catalogo');
           }}
         />
